@@ -13,7 +13,7 @@
 # Mostrar Exemplo pratico em C# e Python
 | Aquivo | Aplicação Pratica |
 | :--- | :--- |
-| Principio_inversao_dependencia.py | Engenharia de SW BackEnd |
+| DIP.py | Engenharia de SW BackEnd |
 | DIP_EXEMPLO_IA_PROVIDER.py | Engenharia de IA |
 | DIP_EXEMPLO_IA_PROVIDER2.py | Engenharia de IA |
 | DIP_EXEMPLO_IA_FALLBACK.py | Engenharia de IA |
@@ -46,4 +46,25 @@
 
 ### Liskov Substitution Principles (LSP)
 
-...
+O LSP afirma que objetos de uma classe derivada devem poder substituir objetos da classe base sem alterar a funcionamento correto do programa. 
+Em outras palavras, se S é um subtipo de T, então objetos do tipo T podem ser substituídos por objetos do tipo S sem afetar o comportamento esperado do programa.
+
+
+As classes derivadas devem implementar os métodos da classe base de forma consistente, garantindo que o comportamento esperado seja mantido.
+    - Subclasse devem implementar os métodos da classe base com o mesmo nome, parâmetros e tipo de retorno exatamente como definido na classe base.
+    - não devem lançar exceções inesperadas
+    - devem manter as pré-condições e pós-condições do método da classe base, exemplo ambos métodos devem retornar uma string, não podem retornar None ou outro tipo de dado.
+    - deve ter os mesmos métodos públicos da classe base, ou seja, não remover métodos da classe base
+    - podem ter métodos adicionais, mas não devem alterar o comportamento dos métodos da classe base
+    - em Python, não há suporte nativo para interfaces, mas podemos usar classes abstratas (ABC) e o módulo abc para definir métodos abstratos que devem se
+
+
+<br>
+<br>
+
+# Mostrar Exemplo pratico em C# e Python
+| Aquivo | Aplicação Pratica |
+| :--- | :--- |
+| LSP.py | Engenharia de SW BackEnd |
+| LSP_EXEMPLO_IA.py | Engenharia de IA |
+| LS_EXEMPLO_IA_EMBEDDING.py | Engenharia de IA |
