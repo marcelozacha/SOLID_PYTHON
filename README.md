@@ -114,3 +114,15 @@ obrigando NotificadorSMS a implementar métodos que não fazem sentido para ele,
 | ISP.py | Engenharia de SW BackEnd |
 | ISP_ORQUESTRADOR.py | Engenharia de IA |
 | ISP_EXEMPLO_ IA_RAG.py | Engenharia de IA |
+
+
+
+
+---
+
+## Referências
+
+- Padrões de projetos Head First
+- Curso Alura
+- Curso de Python Pós Graduação - Especialização em Inteligência Artificial Aplicada UFPR
+- Curso de Python Pós Graduação - Mestrado -  Inteligência Computacional - UTFPR
