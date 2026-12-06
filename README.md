@@ -51,6 +51,7 @@ Em outras palavras, se S é um subtipo de T, então objetos do tipo T podem ser 
 
 
 As classes derivadas devem implementar os métodos da classe base de forma consistente, garantindo que o comportamento esperado seja mantido.
+
     - Subclasse devem implementar os métodos da classe base com o mesmo nome, parâmetros e tipo de retorno exatamente como definido na classe base.
     - não devem lançar exceções inesperadas
     - devem manter as pré-condições e pós-condições do método da classe base, exemplo ambos métodos devem retornar uma string, não podem retornar None ou outro tipo de dado.
