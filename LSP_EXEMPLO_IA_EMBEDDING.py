@@ -2,8 +2,8 @@
     No LSP (Princípio da Substituição de Liskov), diferentes implementações de modelos de embedding vetorial podem ser trocadas livremente na mesma função de busca desde que cumpram o mesmo contrato: receber um texto e devolver um vetor numérico (list[float]) com a mesma dimensionalidade esperada pelo índice ou pela métrica de similaridade usada na busca.
 '''
 
-from abc import ABC, abstractmethod
 import math
+from abc import ABC, abstractmethod
 
 
 class ProvedorEmbedding(ABC):
