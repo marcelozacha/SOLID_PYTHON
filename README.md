@@ -21,7 +21,7 @@
 <br>
 <br>
 
-# Diferenciar DIP DI e IoC
+# Diferenciar DIP, DI e IoC
     
     Na prática, DIP, IoC e DI resolvem o mesmo problema de acoplamento em camadas diferentes: o que deve depender de quê (DIP), quem passa a controlar o fluxo ou a criação (IoC) e como as dependências chegam até quem precisa delas (DI).
 
