@@ -1,13 +1,27 @@
-## S.O.L.I.D. em Python com exemplo de uso para Engenharia de IA e Engenharia de Software
+# S.O.L.I.D. em Python com exemplo de uso para Engenharia de IA e Engenharia de Software
+
+<br>
 
 
-S
-O
-L
-I
-D
+S — Single Responsibility Principle (Princípio da Responsabilidade Única)
 
-### Dependency Inversion Principle (DIP)
+O — Open/Closed Principle (Princípio do Aberto/Fechado)
+
+L — Liskov Substitution Principle (Princípio da Substituição de Liskov)
+
+I — Interface Segregation Principle (Princípio da Segregação de Interface)
+
+D — Dependency Inversion Principle (Princípio da Inversão de Dependência)
+
+<br>
+
+---
+
+<br>
+<br>
+
+# Dependency Inversion Principle (DIP)
+
     Principio de Inversão de Dependencia
 
     O Dependency Inversion Principle (DIP), o "D" do SOLID, estabelece que módulos de alto nível (regras de negócio) não devem depender de módulos de baixo nível (detalhes de infraestrutura, como banco de dados ou APIs externas); ambos devem depender de abstrações (interfaces ou contratos). 
@@ -17,7 +31,7 @@ D
 <br>
 <br>
 
-# Mostrar Exemplo pratico em C# e Python
+### Mostrar Exemplo pratico em C# e Python
 | Aquivo | Aplicação Pratica |
 | :--- | :--- |
 | DIP.py | Engenharia de SW BackEnd |
@@ -28,7 +42,7 @@ D
 <br>
 <br>
 
-# Diferenciar DIP, DI e IoC
+### Diferenciar DIP, DI e IoC
     
     Na prática, DIP, IoC e DI resolvem o mesmo problema de acoplamento em camadas diferentes: o que deve depender de quê (DIP), quem passa a controlar o fluxo ou a criação (IoC) e como as dependências chegam até quem precisa delas (DI).
 
@@ -50,8 +64,10 @@ D
     - DI entrega a dependência: 
         o construtor de OrderService recebe PaymentGateway paymentGateway já instanciado — o que facilita trocar o provedor em produção ou injetar um mock nos testes unitários.
 
+<br>
+<br>
 
-### Liskov Substitution Principles (LSP)
+# Liskov Substitution Principles (LSP)
 
 O LSP, o "L" de SOLID, afirma que objetos de uma classe derivada devem poder substituir objetos da classe base sem alterar a funcionamento correto do programa. 
 Em outras palavras, se S é um subtipo de T, então objetos do tipo T podem ser substituídos por objetos do tipo S sem afetar o comportamento esperado do programa.
@@ -70,15 +86,17 @@ As classes derivadas devem implementar os métodos da classe base de forma consi
 <br>
 <br>
 
-# Mostrar Exemplo pratico em C# e Python
+### Mostrar Exemplo pratico em C# e Python
 | Aquivo | Aplicação Pratica |
 | :--- | :--- |
 | LSP.py | Engenharia de SW BackEnd |
 | LSP_EXEMPLO_IA.py | Engenharia de IA |
 | LS_EXEMPLO_IA_EMBEDDING.py | Engenharia de IA |
 
+<br>
+<br>
 
-### ISP (Interface Segregation Principle)
+# ISP (Interface Segregation Principle)
 
 O "I" de  Solid, diz que nenhuma classe deve ser forçada a depender de métodos ou interfaces que ela não utiliza. 
 Em vez de uma interface genérica e "inchada" que tenta cobrir tudo, vale mais a pena separar em contratos menores e específicos para cada capacidade real.
@@ -90,7 +108,7 @@ obrigando NotificadorSMS a implementar métodos que não fazem sentido para ele,
 <br>
 <br>
 
-# Mostrar Exemplo pratico em C# e Python
+### Mostrar Exemplo pratico em C# e Python
 | Aquivo | Aplicação Pratica |
 | :--- | :--- |
 | ISP.py | Engenharia de SW BackEnd |
