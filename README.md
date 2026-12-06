@@ -1,5 +1,12 @@
 ## S.O.L.I.D. em Python com exemplo de uso para Engenharia de IA e Engenharia de Software
 
+
+S
+O
+L
+I
+D
+
 ### Dependency Inversion Principle (DIP)
     Principio de Inversão de Dependencia
 
@@ -46,7 +53,7 @@
 
 ### Liskov Substitution Principles (LSP)
 
-O LSP afirma que objetos de uma classe derivada devem poder substituir objetos da classe base sem alterar a funcionamento correto do programa. 
+O LSP, o "L" de SOLID, afirma que objetos de uma classe derivada devem poder substituir objetos da classe base sem alterar a funcionamento correto do programa. 
 Em outras palavras, se S é um subtipo de T, então objetos do tipo T podem ser substituídos por objetos do tipo S sem afetar o comportamento esperado do programa.
 
 
@@ -69,3 +76,23 @@ As classes derivadas devem implementar os métodos da classe base de forma consi
 | LSP.py | Engenharia de SW BackEnd |
 | LSP_EXEMPLO_IA.py | Engenharia de IA |
 | LS_EXEMPLO_IA_EMBEDDING.py | Engenharia de IA |
+
+
+### ISP (Interface Segregation Principle)
+
+O "I" de  Solid, diz que nenhuma classe deve ser forçada a depender de métodos ou interfaces que ela não utiliza. 
+Em vez de uma interface genérica e "inchada" que tenta cobrir tudo, vale mais a pena separar em contratos menores e específicos para cada capacidade real.
+
+Se eu tivesse apenas uma interface para notificação: Notificador só com notificar(pedido). 
+O problema de ISP aparece quando alguém começa a enfiar métodos de outros canais no mesmo contrato (ex.: enviar_push, enviar_whatsapp, gerar_recibo_pdf ou registrar_log_auditoria), 
+obrigando NotificadorSMS a implementar métodos que não fazem sentido para ele, ou, levantar NotImplementedError. 
+
+<br>
+<br>
+
+# Mostrar Exemplo pratico em C# e Python
+| Aquivo | Aplicação Pratica |
+| :--- | :--- |
+| ISP.py | Engenharia de SW BackEnd |
+| ISP_ORQUESTRADOR.py | Engenharia de IA |
+| ISP_EXEMPLO_ IA_RAG.py | Engenharia de IA |
