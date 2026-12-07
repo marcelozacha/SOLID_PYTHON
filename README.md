@@ -115,7 +115,47 @@ obrigando NotificadorSMS a implementar métodos que não fazem sentido para ele,
 | ISP_ORQUESTRADOR.py | Engenharia de IA |
 | ISP_EXEMPLO_ IA_RAG.py | Engenharia de IA |
 
+<br>
+<br>
 
+# OCP
+
+O OCP (Open/Closed Principle) diz que uma classe deve estar aberta para extensão, mas fechada para modificação.
+Isso significa que você deve ser capaz de adicionar novos comportamentos a uma classe sem alterar seu código-fonte existente, evitando assim a introdução de bugs em funcionalidades já testadas.
+No contexto de processamento de pagamentos, o OCP é aplicado permitindo que novos métodos de pagamento sejam adicionados sem modificar a lógica existente de processamento de pedidos.
+Por exemplo, se você quiser adicionar um novo método de pagamento, como PIX, você pode criar uma nova classe ProcessadorDePix que implementa a interface ProcessadorDePagamento, sem alterar as classes existentes como rocessadorDeCartao ou ProcessadorDeBoleto.
+Isso mantém o código limpo, modular e fácil de manter, além de permitir que novas funcionalidades sejam adicionadas sem risco de quebrar o comportamento existente.
+Na prática, quando surge um novo meio de pagamento (como PIX), você cria uma nova classe sem precisar sair alterando ProcessadorDePagamento nem reescrever a lógica principal de checkout ou notificação.
+Com abc.ABC e @abstractmethod, o Python bloqueia a instanciação de subclasses incompletas já na criação. Além disso, encapsular o fluxo de pagamento + notificação em um serviço evita repetir processar e notificar oda vez que um pedido entra.
+
+<br>
+<br>
+
+### Mostrar Exemplo pratico em C# e Python
+| Aquivo | Aplicação Pratica |
+| :--- | :--- |
+| OCP.py | Engenharia de SW BackEnd |
+| OCP_EXEMPLO_IA_RAG.py | Engenharia de IA |
+| ISP_SRP_ISP_RAG.py | Engenharia de IA compinação de princípios |
+
+<br>
+<br>
+
+# SRP
+
+O SRP (Single Responsibility Principle) diz que uma classe ou módulo deve ter apenas um motivo para mudar — isto é, uma responsabilidade principal bem definida, sem misturar regras de domínio, persistência/auditoria e entrega de mensagens no mesmo lugar.
+
+<br>
+<br>
+
+### Mostrar Exemplo pratico em C# e Python
+| Aquivo | Aplicação Pratica |
+| :--- | :--- |
+| SRP.py | Engenharia de SW BackEnd |
+| SRP_EXEMPLO_IA.py | Engenharia de IA |
+
+<br>
+<br>
 
 
 ---
